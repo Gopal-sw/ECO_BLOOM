@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>EcoBloom – Cart</title>
+  <link rel="stylesheet" href="ECO_BLOOMCSS.css" />
+</head>
+<body>
+  <header class="eb-header">
+    <h1>&equiv;EcoBloom</h1>
+    <a href="index.html" class="cart-link">Continue Shopping</a>
+  </header>
+
+  <main class="eb-container">
+    <h2 class="section-title">Your Cart</h2>
+
+    <section class="cart-layout">
+      <!-- Left: cart items -->
+      <div class="cart-card" id="cart-items"><!-- added id -->
+
+        <!-- Cart item 1 -->
+        <div class="cart-item" data-id="p1">
+          <img src="https://thumbs.dreamstime.com/b/close-up-several-biodegradable-bamboo-toothbrushes-white-glass-brick-wall-background-image-copy-space-horizontal-171232440.jpg" alt="Bamboo Toothbrush" />
+          <div>
+            <div class="cart-item-title">Bamboo Toothbrush</div>
+            <div class="cart-item-meta">Pack of 2 · Plastic-free</div>
+            <span class="remove-link" data-action="delete">Remove</span><!-- data-action -->
+          </div>
+          <div class="cart-price" data-price="149">1 Pc - ₹149</div><!-- data-price -->
+          <div>
+            <div class="qty-box">
+              <button class="qty-btn" data-action="decrease">-</button>
+              <input type="text" class="qty-input" value="1" />
+              <button class="qty-btn" data-action="increase">+</button>
+            </div>
+          </div>
+          <div class="cart-total">₹149</div>
+        </div>
+
+        <!-- Cart item 2 -->
+        <div class="cart-item" data-id="p2">
+          <img src="https://png.pngtree.com/thumb_back/fh260/background/20240922/pngtree-an-ecologically-aware-bag-with-a-natural-backdrop-compiled-of-fibers-image_16242981.jpg" alt="Jute Shopping Bag" />
+          <div>
+            <div class="cart-item-title">Jute Shopping Bag</div>
+            <div class="cart-item-meta">Medium · Reusable</div>
+            <span class="remove-link" data-action="delete">Remove</span>
+          </div>
+          <div class="cart-price" data-price="249">1 Pc - ₹249</div>
+          <div>
+            <div class="qty-box">
+              <button class="qty-btn" data-action="decrease">-</button>
+              <input type="text" class="qty-input" value="2" />
+              <button class="qty-btn" data-action="increase">+</button>
+            </div>
+          </div>
+          <div class="cart-total">₹498</div>
+        </div>
+      </div>
+
+      <!-- Right: summary -->
+      <aside class="cart-card">
+        <h3 class="summary-title">Order Summary</h3>
+
+        <div class="summary-row">
+          <span>Items total</span>
+          <span id="items-total">₹647</span><!-- id -->
+        </div>
+        <div class="summary-row">
+          <span>Shipping</span>
+          <span id="shipping-amount">₹40</span><!-- id, fixed -->
+        </div>
+        <div class="summary-row">
+          <span>Eco-discount</span>
+          <span id="discount-amount">-₹30</span><!-- id -->
+        </div>
+
+        <div class="summary-row total">
+          <span>Grand Total</span>
+          <span id="grand-total">₹657</span><!-- id -->
+        </div>
+
+        <button class="btn-checkout">Proceed to Checkout</button>
+      </aside>
+    </section>
+  </main>
+
+  <script src="correctjs.js"></script><!-- add this -->
+</body>
+</html>
+

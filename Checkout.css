@@ -1,0 +1,91 @@
+body {
+  font-family: "Poppins", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+  background: radial-gradient(circle at top left, #e6ffe9 0, #f4fff7 45%, #dff5ff 100%);
+}
+
+/* Navbar */
+.eco-navbar {
+  background: linear-gradient(135deg, #103524, #0a2217);
+}
+
+.eco-navbar .navbar-brand i {
+  color: #7df09c;
+}
+
+.eco-navbar .navbar-brand span {
+  font-weight: 600;
+  letter-spacing: 0.05em;
+}
+
+.eco-navbar .nav-link.active {
+  color: #aef3c3 !important;
+}
+
+/* Cards */
+.eco-card {
+  border-radius: 18px;
+  border: 1px solid rgba(255, 255, 255, 0.7);
+  background: linear-gradient(
+      135deg,
+      rgba(255, 255, 255, 0.96),
+      rgba(236, 255, 243, 0.98)
+    );
+  backdrop-filter: blur(20px);
+}
+
+/* Order summary alert */
+.eco-alert {
+  border-radius: 14px;
+  background: rgba(191, 237, 201, 0.5);
+  border: none;
+}
+
+/* Section titles */
+.section-title {
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #2c6f49;
+  margin-bottom: 0.4rem;
+}
+
+/* Form controls */
+.form-control,
+.form-select {
+  border-radius: 10px;
+  border-color: rgba(150, 190, 165, 0.9);
+  font-size: 0.9rem;
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: #2f9f5f;
+  box-shadow: 0 0 0 0.15rem rgba(47, 159, 95, 0.25);
+}
+
+/* Confirmation check icon */
+.eco-check-icon {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 30% 20%, #a5f3c3, #22c55e);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  font-size: 1.4rem;
+  box-shadow: 0 12px 30px rgba(16, 185, 129, 0.5);
+}
+
+/* Footer */
+.eco-footer {
+  background: #0a2217;
+}
+
+/* Small adjustments on mobile */
+@media (max-width: 576px) {
+  .eco-card {
+    border-radius: 16px;
+  }
+}
